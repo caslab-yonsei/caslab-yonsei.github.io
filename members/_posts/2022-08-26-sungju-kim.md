@@ -20,7 +20,7 @@ sidebar:
         reveal: true
         overt: true
         text: sungju.kim at yonsei.ac.kr
-alterlink: https://sites.google.com/view/sungju-kim
+alterlink: https://sungjukim99.github.io/
 components: [contents, publications, patents, photos]
 ---
 
